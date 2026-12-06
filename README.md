@@ -67,7 +67,7 @@ Every table and chart is in [`results/`](results/) (CSV + PNG).
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/network-intrusion-pursuit.git
+https://github.com/OthmaneKhachini/Network-Intrusion-Pursuit
 cd network-intrusion-pursuit
 
 python -m venv .venv                # optional but recommended
