@@ -10,9 +10,7 @@
 ![Experiments](https://img.shields.io/badge/experiments-8%20seeded-blue)
 ![Type](https://img.shields.io/badge/type-university%20AI%20project-orange)
 
-<img src="docs/interface.png" alt="Network Intrusion Pursuit: grid with the attacker, the target and the planned A* path" width="420">
-
-</div>
+### Network Intrusion Pursuit: grid with the attacker, the target and the planned A* path
 
 ---
 
