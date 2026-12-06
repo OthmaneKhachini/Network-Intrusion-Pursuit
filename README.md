@@ -10,7 +10,9 @@
 ![Experiments](https://img.shields.io/badge/experiments-8%20seeded-blue)
 ![Type](https://img.shields.io/badge/type-university%20AI%20project-orange)
 
-<img src="docs/interface.png" alt="Network Intrusion Pursuit: grid with the attacker, the target and the planned A* path" width="420">
+### Network Intrusion Pursuit
+
+*Grid with the attacker (red), the target (gold), and the planned A\* path (cyan).*
 
 </div>
 
@@ -51,23 +53,18 @@ All numbers come from `python experiments.py` (fixed seeds). Counts and win rate
 | Why A\* barely beats Dijkstra here | heuristic assumes 1 per step: A\* saves 90.2% of nodes when all costs are 1, only 5.8% with costs 1 to 5 |
 | Conclusions do not depend on the 1.3 limit | Minimax beats random for every detection factor from 1.1 to 1.5 |
 
-<table>
-<tr>
-<td align="center"><img src="results/exp5_defenders.png" alt="Defender strength with 95% confidence intervals" width="400"><br><sub>Defender strength (95% Wilson intervals)</sub></td>
-<td align="center"><img src="results/exp7_optimality.png" alt="Distance from the exact optimum" width="400"><br><sub>Distance from the exact optimum</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="results/exp2_tradeoff.png" alt="Weighted A* speed versus quality" width="400"><br><sub>Weighted A*: speed vs solution quality</sub></td>
-<td align="center"><img src="results/exp6_costrange.png" alt="A* advantage by cost range" width="400"><br><sub>A* advantage depends on the heuristic quality</sub></td>
-</tr>
-</table>
+| Defender strength (95% Wilson intervals) | Distance from the exact optimum |
+| --- | --- |
+| ![Defender strength](results/exp5_defenders.png) | ![Optimality gap](results/exp7_optimality.png) |
+| Weighted A\*: speed vs solution quality | A\* advantage depends on the heuristic quality |
+| ![Weighted A\*](results/exp2_tradeoff.png) | ![A\* advantage](results/exp6_costrange.png) |
 
 Every table and chart is in [`results/`](results/) (CSV + PNG).
 
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/network-intrusion-pursuit.git
+git clone https://github.com/OthmaneKhachini/Network-Intrusion-Pursuit.git
 cd network-intrusion-pursuit
 
 python -m venv .venv                # optional but recommended
@@ -154,7 +151,6 @@ This installs the requirements, runs PyInstaller and creates `dist\NetworkPursui
 ├── run_all_checks.py    All automatic checks in one command
 ├── build_exe.bat        Windows executable build
 ├── results/             CSV files and charts of the experiments
-├── docs/                Screenshots
 ├── TESTING.md           All test cases (automatic and manual)
 └── requirements.txt
 ```
