@@ -10,7 +10,9 @@
 ![Experiments](https://img.shields.io/badge/experiments-8%20seeded-blue)
 ![Type](https://img.shields.io/badge/type-university%20AI%20project-orange)
 
-### Network Intrusion Pursuit: grid with the attacker, the target and the planned A* path
+<img src="docs/interface.png" alt="Network Intrusion Pursuit: grid with the attacker, the target and the planned A* path" width="420">
+
+</div>
 
 ---
 
@@ -65,7 +67,7 @@ Every table and chart is in [`results/`](results/) (CSV + PNG).
 ## Quick start
 
 ```bash
-https://github.com/OthmaneKhachini/Network-Intrusion-Pursuit
+git clone https://github.com/OthmaneKhachini/Network-Intrusion-Pursuit
 cd network-intrusion-pursuit
 
 python -m venv .venv                # optional but recommended
