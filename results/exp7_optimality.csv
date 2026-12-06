@@ -1,0 +1,10 @@
+k_firewalls,defender,networks,avg_optimal_added_cost,avg_achieved_added_cost,pct_of_optimal_added_cost,reaches_exact_optimum
+1,Random,30,3.47,2.03,58.7,9/30
+1,Minimax d1,30,3.47,3.47,100.0,30/30
+1,Minimax d3,30,3.47,3.47,100.0,30/30
+2,Random,30,6.47,3.33,51.5,2/30
+2,Minimax d1,30,6.47,5.8,89.7,22/30
+2,Minimax d3,30,6.47,6.1,94.3,24/30
+3,Random,10,9.4,4.5,47.9,0/10
+3,Minimax d1,10,9.4,8.0,85.1,4/10
+3,Minimax d3,10,9.4,8.9,94.7,6/10

@@ -1,0 +1,16 @@
+depth,variant,avg_nodes,avg_shortest_path_evals,avg_cache_hits,avg_ms,same_value_as_minimax_%,same_cell_as_minimax_%
+1,Minimax,8.0,16.9,8.0,4.57,100.0,100.0
+1,Alpha-Beta,8.0,16.9,8.0,4.55,100.0,100.0
+1,"Alpha-Beta, unordered",8.0,16.9,8.0,4.97,100.0,100.0
+1,"Alpha-Beta, no cache",8.0,24.9,0.0,6.88,100.0,100.0
+1,Alpha-Beta + terminal eval,7.2,16.9,7.2,4.69,n/a,100.0
+2,Minimax,28.5,37.4,0.0,8.35,100.0,100.0
+2,Alpha-Beta,18.3,27.2,0.0,6.39,100.0,100.0
+2,"Alpha-Beta, unordered",19.1,28.1,0.0,6.41,100.0,100.0
+2,"Alpha-Beta, no cache",18.3,27.2,0.0,8.01,100.0,100.0
+2,Alpha-Beta + terminal eval,16.6,26.3,0.0,6.0,n/a,100.0
+3,Minimax,192.5,321.9,188.4,86.39,100.0,100.0
+3,Alpha-Beta,95.7,183.9,87.5,49.58,100.0,100.0
+3,"Alpha-Beta, unordered",97.0,180.5,88.9,50.04,100.0,76.7
+3,"Alpha-Beta, no cache",95.7,271.4,0.0,71.11,100.0,100.0
+3,Alpha-Beta + terminal eval,68.6,152.2,61.3,48.41,n/a,91.7

@@ -1,0 +1,8 @@
+Network Intrusion Pursuit - experiment run
+date: 2026-12-05 15:48:18
+mode: full   mcts: yes
+python: 3.12.3   platform: Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39
+seeds (networks): 0..49   sizes: [10, 20, 30, 50]   games per case: 100
+depth-4 games: 50   MCTS games: 30   timing repeats: 5
+detection factor: 1.3   exact-gap networks per k: {1: 30, 2: 30, 3: 10}
+total time: about 10 minutes (run in several chunks)

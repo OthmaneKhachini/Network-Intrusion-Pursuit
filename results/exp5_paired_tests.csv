@@ -1,0 +1,13 @@
+firewall_budget,defender_A,defender_B,paired_games,only_A_wins,only_B_wins,mcnemar_p_value
+3,Minimax d3,Minimax d1,100,13,4,0.049
+3,Minimax d1,Random,100,30,0,0.0
+3,Minimax d4,Minimax d3,50,0,0,1.0
+3,Minimax d3 (path+neighbours),Minimax d3,100,2,1,1.0
+5,Minimax d3,Minimax d1,100,21,0,0.0
+5,Minimax d1,Random,100,65,0,0.0
+5,Minimax d4,Minimax d3,50,0,0,1.0
+5,Minimax d3 (path+neighbours),Minimax d3,100,0,3,0.25
+8,Minimax d3,Minimax d1,100,1,0,1.0
+8,Minimax d1,Random,100,40,0,0.0
+8,Minimax d4,Minimax d3,50,0,0,1.0
+8,Minimax d3 (path+neighbours),Minimax d3,100,0,0,1.0

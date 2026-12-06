@@ -1,0 +1,59 @@
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# ---------------------------------------------------------------
+# PyInstaller (build_exe.bat) - publish the .exe as a GitHub Release,
+# do not commit it
+# ---------------------------------------------------------------
+build/
+dist/
+*.spec
+*.exe
+
+# ---------------------------------------------------------------
+# Local scratch files created while running the project
+# ---------------------------------------------------------------
+_play_cache.jsonl
+*.log
+*.tmp
+
+# NOTE: results/ is deliberately TRACKED. It holds the CSV files and charts that
+# the README and the report show. Regenerate with: python experiments.py
+
+# ---------------------------------------------------------------
+# Editors and IDEs
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---------------------------------------------------------------
+# Operating system files
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------
+# Private / submission files you may not want to publish
+# (uncomment if the report contains personal data such as a student ID)
+# ---------------------------------------------------------------
+# docs/*.pdf
+# docs/*.docx
